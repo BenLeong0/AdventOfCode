@@ -25,11 +25,12 @@ select = [
     "I",   # isort
 ]
 ignore = [
-    "B006",  # Allow mutable data structures as default parameters
-    "B008",  # Allow function calls in argument defaults
-    "E731",  # Allow assigning lambdas
-    "UP007", # Allow Union[X, Y] rather than X | Y
-    "UP045", # Allow Optional[X] rather than X | None
-    "UP046", # Allow Generic[X] rather than type parameters in classes
-    "UP047", # Allow Generic[X] rather than type parameters in functions
+    "B006",   # Allow mutable data structures as default parameters
+    "B008",   # Allow function calls in argument defaults
+    "E731",   # Allow assigning lambdas
+    "UP007",  # Allow Union[X, Y] rather than X | Y
+    "UP045",  # Allow Optional[X] rather than X | None
+    "UP046",  # Allow Generic[X] rather than type parameters in classes
+    "UP047",  # Allow Generic[X] rather than type parameters in functions
+    "SIM115", # Raw open()
 ]

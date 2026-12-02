@@ -1,6 +1,5 @@
 from functools import reduce
 
-
 INPUT_FILE_TEST = "2026/inputs/day01.test.in"
 INPUT_FILE = "2026/inputs/day01.in"
 
