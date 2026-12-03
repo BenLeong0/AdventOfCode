@@ -20,7 +20,7 @@ print(part1(INPUT_FILE_TEST_4))  # 30
 print(part1(INPUT_FILE))
 
 
-part2 = lambda f: (m := reduce(lambda p, n: p if [p[k].append(v) for k, v in n.items()] else p, ({((p := sorted(c)) is not None) and (p[1][0] - p[0][0], p[1][1] - p[0][1]): p} for c in combinations(set.union(*[{(r[0], i) for i in range(len(r[1])) if r[1][i] == "#"} for r in enumerate(open(f).read().splitlines())]), 2)), defaultdict(list))) and sum(len([q for x in combinations(ps, 2) if (q := sorted(x)) and q[1][0][0] - q[0][0][0] == v[1] and q[1][0][1] - q[0][0][1] == -v[0]]) for (v, ps) in m.items())
+part2 = lambda f: (m := reduce(lambda p, n: p if [p[k].append(v) for k, v in n.items()] else p, ({((p := sorted(c)) is not None) and (p[1][0] - p[0][0], p[1][1] - p[0][1]): p} for c in combinations(set.union(*[{(r[0], i) for i in range(len(r[1])) if r[1][i] == "#"} for r in enumerate(open(f).read().splitlines())]), 2)), defaultdict(list))) and sum(len([q for q in combinations(sorted(ps), 2) if q[1][0][0] - q[0][0][0] == v[1] and q[1][0][1] - q[0][0][1] == -v[0]]) for (v, ps) in m.items())
 
 print(part2(INPUT_FILE_TEST_1))  # 1
 print(part2(INPUT_FILE_TEST_3))  # 6
