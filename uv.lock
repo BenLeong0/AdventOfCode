@@ -8,14 +8,18 @@ version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
     { name = "rich" },
+]
+
+[package.dev-dependencies]
+dev = [
     { name = "ruff" },
 ]
 
 [package.metadata]
-requires-dist = [
-    { name = "rich", specifier = ">=15.0.0" },
-    { name = "ruff", specifier = ">=0.17.6" },
-]
+requires-dist = [{ name = "rich", specifier = ">=15.0.0" }]
+
+[package.metadata.requires-dev]
+dev = [{ name = "ruff", specifier = ">=0.17.6" }]
 
 [[package]]
 name = "markdown-it-py"
