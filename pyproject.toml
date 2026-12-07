@@ -31,6 +31,7 @@ ignore = [
     "B006",   # Allow mutable data structures as default parameters
     "B008",   # Allow function calls in argument defaults
     "E731",   # Allow assigning lambdas
+    "E741",   # Ambiguous name
     "UP007",  # Allow Union[X, Y] rather than X | Y
     "UP045",  # Allow Optional[X] rather than X | None
     "UP046",  # Allow Generic[X] rather than type parameters in classes
